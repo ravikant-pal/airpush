@@ -28,7 +28,7 @@ app.use(cors());
 // Generate once with: npx web-push generate-vapid-keys
 // Then set as environment variables on Render dashboard
 webpush.setVapidDetails(
-  `mailto:${process.env.VAPID_EMAIL || 'admin@airchat.app'}`,
+  `mailto:${process.env.VAPID_EMAIL || 'notify@airchat.app'}`,
   process.env.VAPID_PUBLIC_KEY,
   process.env.VAPID_PRIVATE_KEY
 );
